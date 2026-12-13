@@ -1,1 +1,1 @@
-LoftyBiz website 1.2.5 built 2026-12-13 (Spanish free tools 209-213, 215-219)
+LoftyBiz website 1.2.6 built 2026-12-13 (Systex 11.5.1 Android APK download and Open Systex Web App buttons on /systex/ and /es/systex/)
