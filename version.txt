@@ -1,1 +1,1 @@
-LoftyBiz website 1.2.6 built 2026-12-13 (Systex 11.5.1 Android APK download and Open Systex Web App buttons on /systex/ and /es/systex/)
+LoftyBiz website 1.2.7 built 2026-12-16 (lesson anchors on /free/ and /es/free/ so #NNN opens that lesson; Spanish tools for 185-208)

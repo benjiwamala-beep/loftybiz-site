@@ -17,6 +17,9 @@
     q.addEventListener('input',apply);
     var h=new URLSearchParams(location.search).get('q');if(h){q.value=h;}
     apply();
+    var goLesson=function(){var mm=/^#(\d{1,3})$/.exec(location.hash||'');if(!mm)return;var id=('00'+mm[1]).slice(-3);
+      for(var i=0;i<items.length;i++){if(items[i].id===id){location.replace(items[i].getAttribute('href'));return;}}};
+    goLesson();window.addEventListener('hashchange',goLesson);
   }
   document.querySelectorAll('form[data-endpoint]').forEach(function(f){
     f.addEventListener('submit',function(e){
